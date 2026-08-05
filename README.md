@@ -132,7 +132,7 @@ shopping-cart/
 
 Clone the repository:
 
-git clone <your-repository-link>
+git clone <https://github.com/alishbatech/shoppingCart-with-useReduce>
 
 Navigate to the project:
 
